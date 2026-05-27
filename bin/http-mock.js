@@ -4,7 +4,6 @@
 const fs   = require('fs');
 const path = require('path');
 const http = require('http');
-const url  = require('url');
 
 const VERSION = '1.0.0';
 
@@ -118,9 +117,9 @@ function startServer(configPath, port, watchMode, corsMode) {
   const globalDelay = config.delay || 0;
 
   const server = http.createServer(async (req, res) => {
-    const parsed   = url.parse(req.url, true);
+    const parsed   = new URL(req.url, `http://localhost`);
     const pathname = parsed.pathname;
-    const query    = parsed.query;
+    const query    = Object.fromEntries(parsed.searchParams);
     const method   = req.method;
     const body     = await readBody(req);
     const start    = Date.now();
