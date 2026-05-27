@@ -1,0 +1,25 @@
+{
+  "name": "http-mock",
+  "version": "1.0.0",
+  "description": "Local HTTP mock server from a JSON routes file — like json-server but zero dependencies",
+  "bin": {
+    "http-mock": "./bin/http-mock.js"
+  },
+  "keywords": [
+    "mock",
+    "http",
+    "api",
+    "server",
+    "json-server",
+    "cli",
+    "developer-tools",
+    "zero-dependencies"
+  ],
+  "author": "Rushabh Shah",
+  "license": "MIT",
+  "engines": { "node": ">=14" },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rushabh5000/http-mock"
+  }
+}
