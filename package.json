@@ -1,9 +1,9 @@
 {
-  "name": "http-mock",
+  "name": "@lowdep/http-mock",
   "version": "1.0.0",
   "description": "Local HTTP mock server from a JSON routes file — like json-server but zero dependencies",
   "bin": {
-    "http-mock": "./bin/http-mock.js"
+    "http-mock": "bin/http-mock.js"
   },
   "keywords": [
     "mock",
@@ -29,8 +29,18 @@
   "engines": {
     "node": ">=14"
   },
+  "files": [
+    "bin/"
+  ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/Rushabh5000/http-mock"
+    "url": "git+https://github.com/Rushabh5000/http-mock.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Rushabh5000/http-mock/issues"
+  },
+  "homepage": "https://github.com/Rushabh5000/http-mock#readme",
+  "publishConfig": {
+    "access": "public"
   }
 }
