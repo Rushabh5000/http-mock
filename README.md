@@ -1,5 +1,8 @@
 # http-mock
 
+![Zero dependencies](https://img.shields.io/badge/dependencies-0-brightgreen) ![Node](https://img.shields.io/badge/node-%3E%3D14-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)
+
+
 Local HTTP mock server from a `mocks.json` definition. Define your API routes once, mock responses with status codes, delays, headers, and path param interpolation. Zero dependencies.
 
 Like `json-server` but with no dependencies and full control over responses.
@@ -131,3 +134,19 @@ http-mock --cors           # Enable CORS headers
 ## License
 
 MIT
+
+---
+
+## Keywords
+
+`mock server` · `mock api` · `json-server alternative` · `mockoon alternative` · `fake api` · `rest mock` · `stub server` · `local api` · `zero dependencies` · `cli`
+
+---
+
+<div align="center">
+
+**Built to solve, shared to help — Rushabh Shah 🛠️✨**
+
+<sub>One of 40+ zero-dependency developer CLI tools — no <code>node_modules</code>, ever.</sub>
+
+</div>

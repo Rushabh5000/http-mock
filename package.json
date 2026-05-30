@@ -13,11 +13,22 @@
     "json-server",
     "cli",
     "developer-tools",
-    "zero-dependencies"
+    "zero-dependencies",
+    "mock server",
+    "mock api",
+    "json-server alternative",
+    "mockoon alternative",
+    "fake api",
+    "rest mock",
+    "stub server",
+    "local api",
+    "zero dependencies"
   ],
   "author": "Rushabh Shah",
   "license": "MIT",
-  "engines": { "node": ">=14" },
+  "engines": {
+    "node": ">=14"
+  },
   "repository": {
     "type": "git",
     "url": "https://github.com/Rushabh5000/http-mock"
